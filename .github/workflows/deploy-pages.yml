@@ -32,6 +32,14 @@ jobs:
         env:
           # Project pages live at https://<user>.github.io/<repo>/
           VITE_BASE: /${{ github.event.repository.name }}/
+          # Site identity (see env.example for the full list)
+          VITE_GOVERNMENT_NAME: Quezon City
+          VITE_GOVERNMENT_TYPE: City
+          VITE_REGION: National Capital Region
+          VITE_PROVINCE: Metro Manila
+          VITE_WEBSITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          VITE_SITE_DESCRIPTION: A community-run transparency portal for Quezon City, Metro Manila
+          VITE_SITE_KEYWORDS: Quezon City, QC, local government, services, transparency
 
       # Single-page app: serve index.html for deep links like /services/health
       - run: cp dist/index.html dist/404.html
