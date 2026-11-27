@@ -98,9 +98,9 @@ const Footer: React.FC = () => {
             <Link to="/sitemap" className={linkClass}>
               Sitemap
             </Link>
-            <a href="/accessibility" className={linkClass}>
+            <Link to="/accessibility" className={linkClass}>
               Accessibility
-            </a>
+            </Link>
           </div>
         </div>
       </Container>
